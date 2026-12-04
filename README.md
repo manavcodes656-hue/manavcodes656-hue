@@ -5,7 +5,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=manavcodes656-hue" alt="manavcodes656-hue" /></a> </p>
 
-- 🔭 I’m currently working on** FITVERSE — AI-powered fitness ecosystem**
+- 🔭 I’m currently working on **FITVERSE — AI-powered fitness ecosystem**
 
 - 🌱 I’m currently learning **AI Engineering, LLMs, Agentic Development , n8n & scalable full-stack systems**
 
